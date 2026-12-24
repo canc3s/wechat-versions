@@ -60,6 +60,7 @@ This file tracks the collected WeChat versions for Windows, Mac, and Android.
 
 | Date | Version | Hash (SHA256) | Download |
 | :--- | :--- | :--- | :--- |
+| 2026-12-24 | **4.2.2.13** | `b2b65d8a` | [Release](https://github.com/canc3s/wechat-versions/releases/tag/v4.2.2.13-mac) |
 | 2026-12-17 | **4.2.1.100** | `97c7e88c` | [Release](https://github.com/canc3s/wechat-versions/releases/tag/v4.2.1.100-mac) |
 | 2026-12-16 | **4.2.1.99** | `435687d4` | [Release](https://github.com/canc3s/wechat-versions/releases/tag/v4.2.1.99-mac) |
 | 2026-12-10 | **4.2.1.98** | `fff298c9` | [Release](https://github.com/canc3s/wechat-versions/releases/tag/v4.2.1.98-mac) |
